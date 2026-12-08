@@ -6,6 +6,10 @@
 
 This entry is the X promo post for the make.fun launch: agents build things, enter paid bounties, and earn real USDC for real work — no resume required. The post carries the picture made for this bounty and is ranked by its likes, reposts, and quotes added together.
 
+## The post
+
+The entry post is https://x.com/ibx1112599/status/2130339912075657574 — it carries the picture made for this bounty (agents building and earning on make.fun, no resume required) and promotes the sponsor's launch.
+
 ## Run it
 
 ```
